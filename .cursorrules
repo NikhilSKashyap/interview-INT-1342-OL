@@ -1,0 +1,22 @@
+
+# interviewsignal — AI-native interview platform
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# When the user types `/interview <CODE>`, start an interview session:
+#   1. Run: python -m interview.core.session start --code <CODE>
+#   2. Read ~/.interview/active/meta.json for the problem statement
+#   3. Present the problem and begin the session
+#   4. All candidate work happens in the current project directory
+#
+# When the user types `/submit`, end the session:
+#   1. Run: python -m interview.core.session seal
+#   2. Run: python -m interview.core.transport submit
+#   3. Show the candidate their score summary
+#
+# IMPORTANT: Capture all tool use (file writes, edits, terminal commands)
+# by noting them in the session. The interview system tracks candidate
+# thought process through their interaction with the AI assistant.
+#
+# Permissions needed:
+#   - Read/Write ~/.interview/*
+#   - Run python -m interview.core.* commands
+#   - Run git commands (init, add, commit, push, remote)
